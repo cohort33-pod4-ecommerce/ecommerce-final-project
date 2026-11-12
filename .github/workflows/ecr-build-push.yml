@@ -99,7 +99,7 @@ jobs:
   #   steps:
   #     - uses: actions/checkout@v7
   #       with:
-  #        repository: cohort33-pod4-ecommerce/k8s-file
+  #         repository: cohort33-pod4-ecommerce/k8s-file
   #         token: ${{ secrets.K8S_REPO_TOKEN }}
 
   #     - name: Set the new image tag and push
