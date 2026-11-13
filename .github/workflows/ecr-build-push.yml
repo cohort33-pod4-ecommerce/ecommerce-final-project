@@ -93,7 +93,7 @@ jobs:
             ${{ steps.ecr.outputs.registry }}/${{ env.IMAGE }}:latest
 
   # ---- 2. Point the k8s-file repo at the new images; Argo CD deploys them ----
-    update-k8s-manifests:
+  update-k8s-manifests:
       needs: [services, build-and-push] # runs only if every image built
       runs-on: ubuntu-latest
       steps:
