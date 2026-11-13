@@ -96,6 +96,7 @@ jobs:
   update-k8s-manifests:
     needs: [services, build-and-push]
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout Kubernetes repository
         uses: actions/checkout@v7
@@ -103,7 +104,6 @@ jobs:
           repository: cohort33-pod4-ecommerce/k8s-file
           token: ${{ secrets.K8S_REPO_TOKEN }}
           path: k8s-file
-
   #     - name: Set the new image tag and push
   #       env:
   #         SERVICES: ${{ join(fromJSON(needs.services.outputs.list), ' ') }}
