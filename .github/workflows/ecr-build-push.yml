@@ -93,14 +93,14 @@ jobs:
             ${{ steps.ecr.outputs.registry }}/${{ env.IMAGE }}:latest
 
   # ---- 2. Point the k8s-file repo at the new images; Argo CD deploys them ----
-  # update-k8s-manifests:
-  #   needs: [services, build-and-push] # runs only if every image built
-  #   runs-on: self-hosted
-  #   steps:
-  #     - uses: actions/checkout@v7
-  #       with:
-  #         repository: cohort33-pod4-ecommerce/k8s-file
-  #         token: ${{ secrets.K8S_REPO_TOKEN }}
+    update-k8s-manifests:
+      needs: [services, build-and-push] # runs only if every image built
+      runs-on: ubuntu-latest
+      steps:
+        - uses: actions/checkout@v7
+          with:
+            repository: cohort33-pod4-ecommerce/k8s-file
+            token: ${{ secrets.K8S_REPO_TOKEN }}
 
   #     - name: Set the new image tag and push
   #       env:
