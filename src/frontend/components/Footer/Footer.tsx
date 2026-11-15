@@ -14,21 +14,21 @@ const { userId } = SessionGateway.getSession();
 const Footer = () => {
   const [sessionId, setSessionId] = useState('');
 
-  useEffect(() => {
+    useEffect(() => {
     setSessionId(userId);
   }, []);
-
-  return (
+   return (
     <S.Footer>
       <div>
-        <p>This website is a DigitalWitch training environment. It is not an actual shop.</p>
         <p>
           <span data-cy={CypressFields.SessionId}>session-id: {sessionId}</span>
         </p>
       </div>
       <p>
-        © {currentYear} DigitalWitch Support Community · Built on the{' '}
-        <a href="https://github.com/open-telemetry/opentelemetry-demo">OpenTelemetry Demo</a>
+        © {currentYear} Emperio Autos · Built on the{' '}
+        <a href="https://github.com/open-telemetry/opentelemetry-demo">
+          OpenTelemetry Demo
+        </a>
       </p>
       <PlatformFlag />
     </S.Footer>

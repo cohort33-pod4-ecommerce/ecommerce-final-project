@@ -16,8 +16,8 @@ export const Banner = styled.div`
 `;
 
 export const BannerImg = styled.img.attrs({
-  src: '/images/digitalwitch-banner.webp',
-  alt: 'Welcome to DigitalWitch',
+  src: '/images/emperio-autos-banner.png',
+  alt: 'Emperio Autos car dealership banner',
 })`
   width: 100%;
   height: auto;
@@ -37,8 +37,9 @@ export const TextContainer = styled.div`
     flex-direction: column;
     justify-content: center;
     align-items: start;
+    box-sizing: border-box;
     width: 50%;
-    padding: 100px 160px 100px 100px;
+    padding: 60px 48px;
   }
 `;
 

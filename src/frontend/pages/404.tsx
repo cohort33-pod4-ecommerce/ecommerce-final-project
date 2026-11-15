@@ -1,3 +1,4 @@
+
 // Copyright The OpenTelemetry Authors
 // SPDX-License-Identifier: Apache-2.0
 
@@ -12,7 +13,7 @@ const NotFoundPage: NextPage = () => {
   return (
     <>
       <Head>
-        <title>DigitalWitch - Page Not Found</title>
+        <title>Emperio Autos - Page Not Found</title>
       </Head>
       <S.Container>
         <S.Code>404</S.Code>
