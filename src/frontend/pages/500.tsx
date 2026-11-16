@@ -12,7 +12,7 @@ const ServerErrorPage: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Emperio Autos - Server</title>
+        <title>Emperio Autos - Server Error</title>
       </Head>
       <S.Container>
         <S.Code>500</S.Code>

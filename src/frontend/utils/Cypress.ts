@@ -1,7 +1,6 @@
-/// <reference types="cypress" />
-
 // Copyright The OpenTelemetry Authors
 // SPDX-License-Identifier: Apache-2.0
+
 import { CypressFields } from './enums/CypressFields';
 
 export { CypressFields };

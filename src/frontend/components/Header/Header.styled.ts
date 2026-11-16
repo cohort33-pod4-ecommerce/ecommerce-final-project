@@ -55,3 +55,15 @@ export const Controls = styled.div`
   display: flex;
   height: 60px;
 `;
+export const ChatbotLink = styled(Link)`
+  display: flex;
+  align-items: center;
+  margin-right: 24px;
+  color: #853b5c;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+`;
