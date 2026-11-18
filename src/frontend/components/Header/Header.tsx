@@ -14,6 +14,7 @@ const Header = () => {
             <S.BrandImg />
           </S.NavBarBrand>
           <S.Controls>
+            <S.ChatbotLink href="/chatbot/">Chat with us</S.ChatbotLink>
             <CurrencySwitcher />
             <CartIcon />
           </S.Controls>

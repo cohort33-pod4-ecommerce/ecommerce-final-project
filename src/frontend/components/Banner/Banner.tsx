@@ -11,9 +11,9 @@ const Banner = () => {
         <S.BannerImg />
       </S.ImageContainer>
       <S.TextContainer>
-        <S.Title>Welcome to DigitalWitch</S.Title>
-        <S.Subtitle>Professional Cloud Security + DevOps Training</S.Subtitle>
-        <Link href="#hot-products"><S.GoShoppingButton>Explore the Store</S.GoShoppingButton></Link>
+        <S.Title>Find Your Perfect Drive</S.Title>
+        <S.Subtitle>Quality Cars. Exceptional Experience.</S.Subtitle>
+        <Link href="#hot-products"><S.GoShoppingButton>Explore Our Cars</S.GoShoppingButton></Link>
       </S.TextContainer>
     </S.Banner>
   );

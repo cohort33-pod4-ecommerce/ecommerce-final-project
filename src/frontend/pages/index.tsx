@@ -22,7 +22,7 @@ const Home: NextPage = () => {
   return (
     <Layout>
       <Head>
-        <title>DigitalWitch - Home</title>
+        <title>Emperio Autos - Home</title>
       </Head>
       <S.Home data-cy={CypressFields.HomePage}>
         <Banner />

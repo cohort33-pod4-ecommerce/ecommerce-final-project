@@ -1,3 +1,4 @@
+
 // Copyright The OpenTelemetry Authors
 // SPDX-License-Identifier: Apache-2.0
 
@@ -43,8 +44,8 @@ export const NavBarBrand = styled(Link)`
 `;
 
 export const BrandImg = styled.img.attrs({
-  src: '/images/digitalwitch-logo.svg',
-  alt: 'DigitalWitch',
+  src: '/images/emperio-autos-logo.png',
+  alt: 'Emperio Autos',
 })`
   width: 280px;
   height: auto;
@@ -53,4 +54,16 @@ export const BrandImg = styled.img.attrs({
 export const Controls = styled.div`
   display: flex;
   height: 60px;
+`;
+export const ChatbotLink = styled.a`
+  display: flex;
+  align-items: center;
+  margin-right: 24px;
+  color: #853b5c;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
 `;
