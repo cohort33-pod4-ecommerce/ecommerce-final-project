@@ -2,7 +2,7 @@
 
 An online telescope shop made of **24 microservices** in 10+ languages. This
 repo holds the **application code**. Every push builds Docker images, pushes
-them to **Amazon ECR**, and updates the **[k8s-file](https://github.com/digitalwitchdemo/k8s-file)**
+them to **Amazon ECR**, and updates the **[k8s-file](https://github.com/cohort33-pod4-ecommerce/k8s-file)**
 repo, which **Argo CD** deploys to the EKS cluster automatically.
 
 ```
@@ -66,9 +66,8 @@ In this repo: **Settings → Secrets and variables → Actions**
 
 ```bash
 # 1. Get the code
-git clone https://github.com/digitalwitchdemo/ecommerce-final-project.git
+git clone https://github.com/cohort33-pod4-ecommerce/ecommerce-final-project.git
 cd ecommerce-final-project
-
 # 2. Change something, e.g. a page in src/frontend/
 # 3. Commit and push
 git add .
