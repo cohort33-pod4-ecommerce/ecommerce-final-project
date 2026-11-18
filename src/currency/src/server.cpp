@@ -117,6 +117,7 @@ namespace
     {"SGD", 1.5349},
     {"THB", 36.012},
     {"ZAR", 16.0583},
+    {"NGN", 1530.70},
   };
 
   const char* version_env = std::getenv("VERSION");
