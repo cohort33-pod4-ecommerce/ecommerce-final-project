@@ -55,7 +55,7 @@ export const Controls = styled.div`
   display: flex;
   height: 60px;
 `;
-export const ChatbotLink = styled(Link)`
+export const ChatbotLink = styled.a`
   display: flex;
   align-items: center;
   margin-right: 24px;
