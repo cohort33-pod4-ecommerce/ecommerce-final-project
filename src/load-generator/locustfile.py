@@ -249,9 +249,9 @@ if browser_traffic_enabled:
                     page.on("console", lambda msg: print(msg.text))
                     await page.route('**/*', add_baggage_header)
                     await page.goto("/cart", wait_until="domcontentloaded")
-                    await page.select_option('[name="currency_code"]', 'CHF')
+                    await page.select_option('[name="currency_code"]', 'GBP')
                     await page.wait_for_timeout(2000)  # giving the browser time to export the traces
-                    logging.info("Currency changed to CHF")
+                    logging.info("Currency changed to GBP")
                 except Exception as e:
                     logging.error(f"Error in change currency task: {str(e)}")
 
